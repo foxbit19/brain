@@ -1,0 +1,7 @@
+node_modules/
+build/
+.env
+backups/
+.superpowers/
+docs/
+.DS_Store
